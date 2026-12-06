@@ -36,6 +36,7 @@ body.home main,body.home .editing,body:not(.home) #start{display:none!important}
 main{grid-template-columns:minmax(0,1fr) minmax(250px,320px);max-width:1430px}.library{display:none}.viewport{background:#e4eae6}.studio{overflow:hidden}details.settings summary{cursor:pointer;font-weight:650;padding:10px 14px;font-size:14px}#update-note{font-size:14px}#update-note:empty{display:none}.actions{gap:8px}.layer{min-height:34px}
 @media(max-width:760px){main{display:block}.inspector{margin-top:12px}.intro{flex-wrap:wrap}header{flex-wrap:wrap}#gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#gallery img,#gallery .empty-thumb{height:100px}#gallery b{font-size:14px;padding:9px}#categories button{padding:6px 10px}}
 </style>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAE9klEQVR42sVXW4iVVRT+1tr7P/+5zMW5aCmUlPqQqAkjCVGCBepD9RCYRKSgWJEk9KD0EE1BRDkR2kBoadlk2SQImsWgFmgUODheaByKTuKdIYZ0xjn3vffq4feM5zZn8jDghvWy2Xvdv2+vTbi9CIAAAFauVNPqc4+AvDpjDeCEUMtiEq00ILnRf256vdi3z5baoqKNtjavdd59m8G8Ck7mERNBCk7d6bp1V5wImPrhXPdQ/+Ut6OvL5W1SXn3DupVNIWO+Zz/0qOQMxFpAIDUbL3aCSCmQp+Ey2d+yWj89smvf9SDy9nbGwIBuDeeOUzi0WNKZHAAFIsZkLhEHwFLY9ySdPTGU9pZg7lyjcOyYTG2bvYmj4TWSzOTA5IGIMNmLiECkkDM5joXvj0o6mfz4018Ir63wW2+Ez8JTc5CzAIGL+4jAXFsynHNwIqUlcfAUkLN/DU1JP6ybbvptUDQbxhKouOKKGYlMGulstlzRhAAghEMhxPwwrHOFWGMYK1A0u+mm36Yh3EBMSlBsgYkwnExg/swHsWzhIjREomOZrF7qQM1IKonDZ07i94vn0RCJlgVARAqOGzQRbKkSxYwbiVG8suIZdKx+GZ7WNZWg/bnV2NS1A9t7DmJKrK44EwCIYDWcEBQVGR9OJrFs4SJsXbsBIgJjbU0OaKWwde0GnB+8hiNnT6ExGi12wkkFqBHBOos1S5dDAFjnoJWqSaxzEABrli6HdRaoUD6uVENPacxobgEV1NyJBAoLammdK0tr4R5R0NUzmlvgKV10dyxLlcmrPO1MVBaBqgDPSnvGWggqo4ir8UYQeRDN4TMn8eJH7+LvwWsQETjnsO3Qfmzc2YnRdApOBKPpFDbu7MS2Q/vhRMYiroYcnphBAyVf/NyDPd98jqNn+0BESGTS6DjQjc7uLsQHr4KJEB+8is7uLnQc6EY6mwXzxISqJyaUwMf3XliHJ+YtxPNLnoSIoD4Sxd7X38S1f4ewYOYsOBEsmDkL37ZvwYzmVkR9H8ZasKrRgdL0PXDPdKxf9lTRmcfnzi+7t+qxpWVllCosOm4JlFJFF90tPihspqDjbQkKbBEyRARKqf/vABMhawzOXboAIhpTxkTQShU9F4oZqiTHitUYEqxzICKcu3QBWWMCJE3kgHMO0ZCP7T0HMZxMIFSBhvNYd+KCF69QJC+CkNYYTiawvecgoiEfroQzKjsggqjvY+DKRTz7/lsYuHIRWWMgImPMGETOYGIwlwjlhTBw+baOqO9XfFErNqF1Do3RGHrjf2Lx5ldx5O0OLJ7zEIwx8LTGgd5fsevoj9BKBR0h5TNYIpPC6fNxpLIZNEZjZYw5IQqsc6iLRHAjMYpUNgMigqc1Pti/F+981wVrHZgJ4zU4MyHmhxELR8Y1HjjAJNUmGhFBc6wBqWwWL33yIb4+/hOmNk4BE1WFl+QnoirGwSRaBGq8ydeJIKw99Mb/wBt7PkPPqROY3tyKnDFwkzKnQmmQGxFhW5ETROB7HjZ9uQM5Y3BvUwtyxkzSkCwW5Eb4en2mD1bi0Eog5YHl4VQXidQ8mJQNpVoJrMSv12f6GJ09GYLbzZ5miNjxaLlqLe8sdMueZoLbHdi+yx+Tu/41yxM5ZU4PpJI69lWkJZYB0VQA00gxERER1yhERIqCjy+hX4zpHOq/vD7zw9FE4ef0rn7P/wN+7rtJciGtcQAAAABJRU5ErkJggg==">
 </head>
 <body class="home">
 <header><div><h1>사회과 삽화 편집기</h1><p>인물과 말풍선을 배치해 흑백 시험지 삽화를 만듭니다.</p></div>
@@ -1408,7 +1409,7 @@ $('request').onsubmit=e=>{
  if(!result||!result.length){$('command-note').textContent=result?'교실 장면에는 학생을 다섯 명까지 배치할 수 있어요.':'장면을 찾기 어려워요. ‘학생 세 명과 칠판 수업’, ‘법정’, ‘단체 대화방’처럼 입력해 보세요.';return;}
  startScene(...result);
 };
-const updateButton=$('update'),release='cc0af06fdebe5a47';
+const updateButton=$('update'),release='b7ccc1c5606f02b6';
 async function checkRelease(manual){
  try{
   const res=await fetch('./version.json',{cache:'no-store'});if(!res.ok)throw Error();
